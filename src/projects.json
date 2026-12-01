@@ -98,5 +98,12 @@
  {"slug":"roto","name":"roto","kind":"demo","tagline":"Roto demo effect using Lua and TIC-80.","summary":"A roto effect written in Lua for the TIC-80 fantasy computer.","media":{"type":"image","src":"roto/video.gif","alt":"roto effect recording"}},
  {"slug":"starfield","name":"starfield","kind":"demo","tagline":"Starfield demo effect using Lua and TIC-80.","summary":"A starfield effect written in Lua for the TIC-80 fantasy computer.","media":{"type":"image","src":"starfield/video.gif","alt":"starfield effect recording"}},
  {"slug":"wobble","name":"wobble","kind":"demo","tagline":"Wobbly text demo effect using Lua and TIC-80.","summary":"A wobbly text effect written in Lua for the TIC-80 fantasy computer.","media":{"type":"image","src":"wobble/video.gif","alt":"wobble text effect recording"}},
+ {"slug":"downbeat","name":"downbeat","kind":"tool",
+  "tagline":"A command-line tool for Logic Pro.",
+  "summary":"Create projects, manage tracks, control playback, and edit MIDI notes from the terminal.",
+  "example":"downbeat project new \"Night Drive\" --tempo 92 --signature 6/8 --key \"A minor\"",
+  "features":["Start from a saved Logic Pro template and set the tempo, time signature, and key.","List, create, rename, and mute tracks. Start or stop playback and save the project.","List MIDI notes by track and bar, transpose them, or add, update, and delete individual notes."],
+  "requirements":"macOS 15 or later, Logic Pro in English, and Accessibility and Automation permissions.","media":null},
+
  {"slug":"skills","name":"Skills","kind":"skills","tagline":"Portable skills for AI agents.","summary":"A collection of personal skills that work across Codex, Copilot, Gemini, and Claude Code. Each skill keeps its instructions in a SKILL.md file.","features":["Designers for portable workflows, tasks, coaches, conversations, and opportunities, with durable state that survives a change of agent.","Writing skills: clear language, succinct documents, career narratives, and recipes.","Tools for diagrams, macOS icons, flashcards, and task logging hooks."],"media":null}
 ]
