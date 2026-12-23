@@ -100,8 +100,11 @@ for p in projects:
     if p.get("requirements"):
         h += f'<p>Requires {e(p["requirements"])}</p>'
     links = [f'<a href="{GH}{p["slug"]}">Source on GitHub</a>']
-    if p["kind"] == "app" and p.get("released", True):
-        links.insert(0, f'<a href="{GH}{p["slug"]}/releases/latest">Download the latest release</a>')
+    # Apps publish to macos-releases, where searching for the name shows the newest version.
+    # "releases" in projects.json overrides the link, and null leaves it out until the first release.
+    download = p.get("releases", f'{GH}macos-releases/releases?q={p["slug"]}&expanded=true')
+    if p["kind"] == "app" and download:
+        links.insert(0, f'<a href="{e(download)}">Download the latest release</a>')
     h += '<p class="links">' + " &middot; ".join(links) + "</p>"
     h += f'<p><a href="{b}projects/index.html">Back to all projects</a></p>'
     write(f"projects/{p['slug']}/index.html", page(p["name"], h, d, p["tagline"]))
