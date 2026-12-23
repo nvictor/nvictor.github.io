@@ -100,7 +100,7 @@ for p in projects:
     if p.get("requirements"):
         h += f'<p>Requires {e(p["requirements"])}</p>'
     links = [f'<a href="{GH}{p["slug"]}">Source on GitHub</a>']
-    if p["kind"] == "app":
+    if p["kind"] == "app" and p.get("released", True):
         links.insert(0, f'<a href="{GH}{p["slug"]}/releases/latest">Download the latest release</a>')
     h += '<p class="links">' + " &middot; ".join(links) + "</p>"
     h += f'<p><a href="{b}projects/index.html">Back to all projects</a></p>'
